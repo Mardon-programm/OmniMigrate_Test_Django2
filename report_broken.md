@@ -1,6 +1,6 @@
-# Contract check — Contract check
+# Contract check — Django 2.2 -> Django 5.2 (broken AI migration)
 
-Generated 2026-12-25 11:54 UTC by the [OmniMigrate free contract gate](https://github.com/Mardon-programm/OmniMigrate_Contract_check).
+Generated 2026-12-25 12:00 UTC by the [OmniMigrate free contract gate](https://github.com/Mardon-programm/OmniMigrate_Contract_check).
 Floor: `min_line_ratio ≥ 0.75` (hard floor 0.75), symbol deletion protection on.
 Free tier: up to 100 Python files, 262144 bytes/file. single-file AST only; no cross-file context, no self-heal, no signed audit chain.
 
