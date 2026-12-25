@@ -1,6 +1,3 @@
-# -*- coding: utf-8 -*-
-from __future__ import unicode_literals
-
 from django.http import HttpResponse
 from django.shortcuts import get_object_or_404, render
 from blog.forms import PostForm
@@ -17,11 +14,11 @@ def post_detail(request, slug):
     post = get_object_or_404(Post, slug=slug, is_published=True)
     tags = normalize_tags(request.GET.get("tags", ""))
     byline = format_byline(post.author, post.published_at)
-    return render(request, "blog/detail.html", {
-        "post": post,
-        "tags": tags,
-        "byline": byline,
-    })
+    return render(
+        request,
+        "blog/detail.html",
+        {"post": post, "tags": tags, "byline": byline},
+    )
 
 
 def post_create(request):

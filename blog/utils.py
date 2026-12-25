@@ -1,6 +1,3 @@
-# -*- coding: utf-8 -*-
-from __future__ import unicode_literals
-
 import re
 
 
@@ -26,5 +23,5 @@ def normalize_tags(raw_tags):
 
 def format_byline(author, published_at):
     if published_at is None:
-        return "%s (draft)" % author
-    return "%s — %s" % (author, published_at.strftime("%Y-%m-%d"))
+        return f"{author} (draft)"
+    return f"{author} — {published_at.strftime('%Y-%m-%d')}"
